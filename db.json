@@ -1,0 +1,32 @@
+{
+  "resumes": [
+    {
+      "fullname": "Jithu Joseph",
+      "location": "vadv",
+      "jobTitle": "Machine Learning Engineer",
+      "email": "adva",
+      "contact": "va",
+      "linkedin": "adv",
+      "github": "adv",
+      "degree": "advad",
+      "college": "adv",
+      "passout": "adv",
+      "skill": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "id": "ukRE4Yy763I"
+    }
+  ],
+  "downloads": [],
+  "$schema": ["./node_modules/json-server/schema.json"]
+}
